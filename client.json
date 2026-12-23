@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kirokuslope": {
+      "type": "http",
+      "url": "https://kiroku-slope.soraumi0316.chatgpt.site/board/mcp"
+    }
+  }
+}
